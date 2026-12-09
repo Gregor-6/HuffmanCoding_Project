@@ -1,7 +1,7 @@
 ## About
 
 This is a project I created for my CS-2123 Data Structures course. 
-It takes a .txt file as input and performs **Huffman Encoding** to reduce the file size to around **50% of the original size**.
+It takes a .txt file as input and performs **Huffman Encoding** to reduce the file size to around **60% of the original size**.
 
 ## How to use
 
